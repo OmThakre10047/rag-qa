@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+data/index/*
+!data/index/.gitkeep
+data/raw/*.pdf
+.pytest_cache/
